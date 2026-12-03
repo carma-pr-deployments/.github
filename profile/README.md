@@ -11,7 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
-| [#871](https://github.com/cismet/carma/pull/871) | geoportal 1.5 | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-871-geoportal/) | 2026-12-02 20:07 |
+| [#871](https://github.com/cismet/carma/pull/871) | geoportal 1.5 | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-871-geoportal/) | 2026-12-03 10:38 |
 
 <details>
 <summary>8 PRs still on the old shared site (until their next commit)</summary>
