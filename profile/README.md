@@ -14,10 +14,11 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 | [#871](https://github.com/cismet/carma/pull/871) | geoportal 1.5 | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-871-geoportal/) | 2026-12-03 15:30 |
 
 <details>
-<summary>8 PRs still on the old shared site (until their next commit)</summary>
+<summary>9 PRs still on the old shared site (until their next commit)</summary>
 
 | PR | Title | Author | Preview |
 |---|---|---|---|
+| [#884](https://github.com/cismet/carma/pull/884) | Hochwassergefahrenkarte Wuppertal 3.5 | helllth | [floodingmap-wuppertal](https://cismet.github.io/carma-pr-deployments/884/floodingmap-wuppertal/) |
 | [#865](https://github.com/cismet/carma/pull/865) | carma plan: built-before-shown scenarios, new car, rim floor at the cut | helllth | [geoportal](https://cismet.github.io/carma-pr-deployments/865/geoportal/) |
 | [#822](https://github.com/cismet/carma/pull/822) | Add Classic and NG oblique imagery viewing to Geoportal | mxfh | [geoportal](https://cismet.github.io/carma-pr-deployments/822/geoportal/), [stories](https://cismet.github.io/carma-pr-deployments/822/stories/) |
 | [#815](https://github.com/cismet/carma/pull/815) | Feature/0814 additive sharing of workflows | d4v3000 | [geoportal](https://cismet.github.io/carma-pr-deployments/815/geoportal/) |
