@@ -29,7 +29,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 </details>
 
-3 open PRs have no deploy line. To get a preview, put this line into the PR description:
+2 open PRs have no deploy line. To get a preview, put this line into the PR description:
 
 ```
 deploy: ["geoportal"]
