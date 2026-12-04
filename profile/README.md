@@ -11,7 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
-| [#884](https://github.com/cismet/carma/pull/884) | Hochwassergefahrenkarte Wuppertal 3.5 | helllth | [floodingmap-wuppertal](https://carma-pr-deployments.github.io/pr-884-floodingmap-wuppertal/) | 2026-12-03 20:08 |
+| [#884](https://github.com/cismet/carma/pull/884) | Hochwassergefahrenkarte Wuppertal 3.5 | helllth | [floodingmap-wuppertal](https://carma-pr-deployments.github.io/pr-884-floodingmap-wuppertal/) | 2026-12-04 12:00 |
 | [#871](https://github.com/cismet/carma/pull/871) | geoportal 1.5 | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-871-geoportal/) | 2026-12-04 10:57 |
 
 <details>
