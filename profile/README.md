@@ -11,6 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
+| [#892](https://github.com/cismet/carma/pull/892) | Feature/00890 improve desktop and mobile UI | PavelOlkhovoi | [tz-leerstandsmanagement](https://carma-pr-deployments.github.io/pr-892-tz-leerstandsmanagement/) | 2026-12-11 16:57 |
 | [#891](https://github.com/cismet/carma/pull/891) | Starkregengefahrenkarte Wuppertal: MapLibre und 3D | helllth | [rainhazardmap-wuppertal](https://carma-pr-deployments.github.io/pr-891-rainhazardmap-wuppertal/) | 2026-12-10 13:10 |
 | [#888](https://github.com/cismet/carma/pull/888) | imrove ui in wizard modal | PavelOlkhovoi | [tz-leerstandsmanagement](https://carma-pr-deployments.github.io/pr-888-tz-leerstandsmanagement/) | 2026-12-09 19:45 |
 | [#884](https://github.com/cismet/carma/pull/884) | Hochwassergefahrenkarte Wuppertal 3.5 | helllth | [floodingmap-wuppertal](https://carma-pr-deployments.github.io/pr-884-floodingmap-wuppertal/) | 2026-12-04 12:00 |
