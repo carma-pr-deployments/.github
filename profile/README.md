@@ -11,6 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
+| [#897](https://github.com/cismet/carma/pull/897) | Feature/00896 set not empty data for buildings | PavelOlkhovoi | [tz-leerstandsmanagement](https://carma-pr-deployments.github.io/pr-897-tz-leerstandsmanagement/) | 2026-12-16 13:31 |
 | [#893](https://github.com/cismet/carma/pull/893) | geoportal 1.5: load time | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-893-geoportal/) | 2026-12-16 09:05 |
 | [#891](https://github.com/cismet/carma/pull/891) | Starkregengefahrenkarte Wuppertal: MapLibre und 3D | helllth | [rainhazardmap-wuppertal](https://carma-pr-deployments.github.io/pr-891-rainhazardmap-wuppertal/) | 2026-12-10 13:10 |
 | [#884](https://github.com/cismet/carma/pull/884) | Hochwassergefahrenkarte Wuppertal 3.5 | helllth | [floodingmap-wuppertal](https://carma-pr-deployments.github.io/pr-884-floodingmap-wuppertal/) | 2026-12-04 12:00 |
