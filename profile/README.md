@@ -15,7 +15,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 | [#893](https://github.com/cismet/carma/pull/893) | geoportal 1.5: load time | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-893-geoportal/) | 2026-12-17 18:20 |
 | [#891](https://github.com/cismet/carma/pull/891) | Starkregengefahrenkarte Wuppertal: MapLibre und 3D | helllth | [rainhazardmap-wuppertal](https://carma-pr-deployments.github.io/pr-891-rainhazardmap-wuppertal/) | 2026-12-10 13:10 |
 | [#884](https://github.com/cismet/carma/pull/884) | Hochwassergefahrenkarte Wuppertal 3.5 | helllth | [floodingmap-wuppertal](https://carma-pr-deployments.github.io/pr-884-floodingmap-wuppertal/) | 2026-12-04 12:00 |
-| [#871](https://github.com/cismet/carma/pull/871) | geoportal 1.5 | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-871-geoportal/) | 2026-12-17 18:14 |
+| [#871](https://github.com/cismet/carma/pull/871) | geoportal 1.5 | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-871-geoportal/) | 2026-12-18 16:12 |
 
 <details>
 <summary>8 PRs still on the old shared site (until their next commit)</summary>
