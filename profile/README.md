@@ -11,7 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
-| [#903](https://github.com/cismet/carma/pull/903) | carma API: described functions for tests, the console and the AI | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-903-geoportal/) | 2026-12-25 13:08 |
+| [#903](https://github.com/cismet/carma/pull/903) | carma API: described functions for tests, the console and the AI | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-903-geoportal/) | 2026-12-26 18:34 |
 | [#900](https://github.com/cismet/carma/pull/900) | Feature/00899 add filter in menu | PavelOlkhovoi | [tz-leerstandsmanagement](https://carma-pr-deployments.github.io/pr-900-tz-leerstandsmanagement/) | 2026-12-21 14:16 |
 | [#792](https://github.com/cismet/carma/pull/792) | Feature/00790 bug fixing on the annotations addon | PavelOlkhovoi | [geoportal](https://carma-pr-deployments.github.io/pr-792-geoportal/) | 2026-12-25 23:14 |
 
