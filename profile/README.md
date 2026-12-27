@@ -11,6 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
+| [#905](https://github.com/cismet/carma/pull/905) | carma API: addons in apps without a store, stadtplan first | helllth | [stadtplan](https://carma-pr-deployments.github.io/pr-905-stadtplan/) | 2026-12-27 16:28 |
 | [#904](https://github.com/cismet/carma/pull/904) | Geoportal: map and controls show at once on a reload | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-904-geoportal/) | 2026-12-27 13:07 |
 | [#900](https://github.com/cismet/carma/pull/900) | Feature/00899 add filter in menu | PavelOlkhovoi | [tz-leerstandsmanagement](https://carma-pr-deployments.github.io/pr-900-tz-leerstandsmanagement/) | 2026-12-21 14:16 |
 | [#792](https://github.com/cismet/carma/pull/792) | Feature/00790 bug fixing on the annotations addon | PavelOlkhovoi | [geoportal](https://carma-pr-deployments.github.io/pr-792-geoportal/) | 2026-12-25 23:14 |
@@ -27,7 +28,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 </details>
 
-To get a preview, put this line into the PR description:
+1 open PRs have no deploy line. To get a preview, put this line into the PR description:
 
 ```
 deploy: ["geoportal"]
