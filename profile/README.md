@@ -11,7 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
-| [#787](https://github.com/cismet/carma/pull/787) | Feature/0785 add routing addon | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-787-geoportal/) | 2026-12-28 10:08 |
+| [#787](https://github.com/cismet/carma/pull/787) | Feature/0785 add routing addon | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-787-geoportal/) | 2026-12-28 12:07 |
 
 To get a preview, put this line into the PR description:
 
