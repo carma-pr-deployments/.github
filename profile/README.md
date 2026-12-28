@@ -13,7 +13,6 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 |---|---|---|---|---|
 | [#815](https://github.com/cismet/carma/pull/815) | Feature/0814 additive sharing of workflows | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-815-geoportal/) | 2026-12-28 10:18 |
 | [#787](https://github.com/cismet/carma/pull/787) | Feature/0785 add routing addon | d4v3000 | [geoportal](https://carma-pr-deployments.github.io/pr-787-geoportal/) | 2026-12-28 10:08 |
-| [#752](https://github.com/cismet/carma/pull/752) | #749 add feature keyboard nav addon | PavelOlkhovoi | [geoportal](https://carma-pr-deployments.github.io/pr-752-geoportal/) | 2026-12-28 10:50 |
 
 To get a preview, put this line into the PR description:
 
