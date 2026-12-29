@@ -9,16 +9,9 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 **[Dashboard with deploy status, QR codes and all open PRs](https://carma-pr-deployments.github.io/)**
 
-No pull request has a preview right now.
-
-<details>
-<summary>1 PRs still on the old shared site (until their next commit)</summary>
-
-| PR | Title | Author | Preview |
-|---|---|---|---|
-| [#910](https://github.com/cismet/carma/pull/910) | Stadtplan: Claude can steer the map | helllth | [stadtplan](https://cismet.github.io/carma-pr-deployments/910/stadtplan/), [geoportal](https://cismet.github.io/carma-pr-deployments/910/geoportal/) |
-
-</details>
+| PR | Title | Author | Preview | Deployed |
+|---|---|---|---|---|
+| [#910](https://github.com/cismet/carma/pull/910) | Stadtplan: Claude can steer the map | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-910-geoportal/), [stadtplan](https://carma-pr-deployments.github.io/pr-910-stadtplan/) | 2026-12-29 15:22 |
 
 To get a preview, put this line into the PR description:
 
