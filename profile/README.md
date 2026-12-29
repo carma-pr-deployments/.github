@@ -11,7 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 | PR | Title | Author | Preview | Deployed |
 |---|---|---|---|---|
-| [#910](https://github.com/cismet/carma/pull/910) | Stadtplan: Claude can steer the map | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-910-geoportal/), [stadtplan](https://carma-pr-deployments.github.io/pr-910-stadtplan/) | 2026-12-29 15:45 |
+| [#910](https://github.com/cismet/carma/pull/910) | Stadtplan: Claude can steer the map | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-910-geoportal/), [stadtplan](https://carma-pr-deployments.github.io/pr-910-stadtplan/) | 2026-12-29 16:13 |
 
 To get a preview, put this line into the PR description:
 
