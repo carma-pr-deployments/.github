@@ -9,9 +9,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 **[Dashboard with deploy status, QR codes and all open PRs](https://carma-pr-deployments.github.io/)**
 
-| PR | Title | Author | Preview | Deployed |
-|---|---|---|---|---|
-| [#908](https://github.com/cismet/carma/pull/908) | carmaTwin, apps sorted by city, 13 playgrounds retired | helllth | [geoportal](https://carma-pr-deployments.github.io/pr-908-geoportal/) | 2026-12-29 12:48 |
+No pull request has a preview right now.
 
 To get a preview, put this line into the PR description:
 
