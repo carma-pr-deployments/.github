@@ -11,7 +11,7 @@ Running previews of open pull requests in [cismet/carma](https://github.com/cism
 
 No pull request has a preview right now.
 
-1 open PRs have no deploy line. To get a preview, put this line into the PR description:
+To get a preview, put this line into the PR description:
 
 ```
 deploy: ["geoportal"]
